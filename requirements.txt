@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+scikit-learn
+requests
+openpyxl
+xlsxwriter
+ortools
+folium
+streamlit-folium
